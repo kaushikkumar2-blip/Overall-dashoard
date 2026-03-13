@@ -194,7 +194,7 @@ def fmt_date(s: str) -> str:
 with st.sidebar:
     st.markdown("## 📦 Seller Dashboard")
     st.divider()
-    data_path = st.text_input("CSV file path", value="data.csv")
+    data_path = st.text_input("CSV file path", value="7febf8a8c08b66c779f7b45bf5b9a826.csv")
     st.divider()
     st.markdown("### Global Filters")
 
